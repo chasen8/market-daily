@@ -1,49 +1,10 @@
 {
- "XRPUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 8,
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-08-16T18:25:10.487792+00:00",
-  "pool_entry_price": 0.9983,
-  "high_since": 0.9983,
-  "low_since": 0.9983,
-  "alert_count": 2
- },
- "BTCUSDT": {
-  "grade": "C",
-  "total": -8,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 0,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-04T17:18:46.525924+00:00",
-  "pool_entry_price": 80337.28,
-  "high_since": 80337.28,
-  "low_since": 80337.28,
-  "alert_count": 2
- },
- "NEARUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 4,
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-26T15:35:08.344346+00:00",
-  "pool_entry_price": 3.027,
-  "high_since": 3.027,
-  "low_since": 3.027,
-  "alert_count": 2
- },
  "ETHUSDT": {
-  "grade": "C",
-  "total": -2,
+  "grade": "B",
+  "total": 0,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 3,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 8,
   "pool_direction": "short",
   "pool_entry_ts": "2026-10-18T19:28:25.932779+00:00",
   "pool_entry_price": 2358.3,
@@ -51,12 +12,51 @@
   "low_since": 2358.3,
   "alert_count": 2
  },
+ "BTCUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -5,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-04T17:18:46.525924+00:00",
+  "pool_entry_price": 80337.28,
+  "high_since": 80337.28,
+  "low_since": 80337.28,
+  "alert_count": 2
+ },
+ "XRPUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 3,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-08-16T18:25:10.487792+00:00",
+  "pool_entry_price": 0.9983,
+  "high_since": 0.9983,
+  "low_since": 0.9983,
+  "alert_count": 2
+ },
+ "EDENUSDT": {
+  "grade": "C",
+  "total": -2,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 1,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 0.03958,
+  "high_since": 0.04693,
+  "low_since": 0.03958,
+  "alert_count": 1
+ },
  "NVDABUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": -1,
+  "grade": "C",
+  "total": -4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 0,
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-05T09:06:50.951650+00:00",
   "pool_entry_price": 134.42,
@@ -66,10 +66,10 @@
  },
  "ZECUSDT": {
   "grade": "B",
-  "total": 17,
+  "total": 1,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 18,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 27,
   "pool_direction": "short",
   "pool_entry_ts": "2026-11-20T21:29:03.270241+00:00",
   "pool_entry_price": 737.77,
@@ -79,10 +79,10 @@
  },
  "BNBUSDT": {
   "grade": "C",
-  "total": -9,
+  "total": -6,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": -13,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 6,
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
   "pool_entry_price": 428.34,
@@ -91,11 +91,11 @@
   "alert_count": 2
  },
  "SOLUSDT": {
-  "grade": "B",
-  "total": 1,
+  "grade": "C",
+  "total": -10,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 14,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -8,
   "pool_direction": "short",
   "pool_entry_ts": "2026-09-23T14:59:19.302796+00:00",
   "pool_entry_price": 115.12,
@@ -103,25 +103,12 @@
   "low_since": 115.12,
   "alert_count": 2
  },
- "ENAUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 8,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-27T08:09:27.175796+00:00",
-  "pool_entry_price": 0.1069,
-  "high_since": 0.1069,
-  "low_since": 0.1069,
-  "alert_count": 2
- },
  "SOXLBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 5,
+  "grade": "C",
+  "total": -10,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -6,
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-01T19:55:19.728767+00:00",
   "pool_entry_price": 46.24,
@@ -129,12 +116,25 @@
   "low_since": 46.24,
   "alert_count": 2
  },
- "HYPEUSDT": {
-  "grade": "B",
-  "total": 4,
+ "NEARUSDT": {
+  "grade": "C",
+  "total": -12,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 4,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 10,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-26T15:35:08.344346+00:00",
+  "pool_entry_price": 3.027,
+  "high_since": 3.027,
+  "low_since": 3.027,
+  "alert_count": 2
+ },
+ "HYPEUSDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 7,
   "pool_direction": "short",
   "pool_entry_ts": "2026-11-28T09:22:33.946421+00:00",
   "pool_entry_price": 63.53,
@@ -142,63 +142,24 @@
   "low_since": 63.53,
   "alert_count": 2
  },
- "EDENUSDT": {
-  "grade": "B",
-  "total": 16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 0,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 0.03958,
-  "high_since": 0.04693,
-  "low_since": 0.03958,
-  "alert_count": 1
- },
- "ALLOUSDT": {
+ "XAUTUSDT": {
   "grade": "C",
-  "total": -2,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 1,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.1244,
-  "high_since": 0.1244,
-  "low_since": 0.1244,
-  "alert_count": 2
- },
- "TRXUSDT": {
-  "grade": "C",
-  "total": -15,
+  "total": -22,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 7,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 5,
   "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.2634,
-  "high_since": 0.2634,
-  "low_since": 0.2634,
-  "alert_count": 2
- },
- "SPCXBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": -7,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 133.89,
-  "high_since": 133.89,
-  "low_since": 133.89,
+  "pool_entry_ts": "2026-11-27T08:09:27.175796+00:00",
+  "pool_entry_price": 3656.56,
+  "high_since": 3656.56,
+  "low_since": 3656.56,
   "alert_count": 2
  },
  "STRKUSDT": {
-  "grade": "C",
-  "total": -10,
+  "grade": "B",
+  "total": 6,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "dom": 6,
   "pool_direction": "short",
   "pool_entry_ts": "2026-11-29T12:37:24.350097+00:00",
@@ -207,51 +168,12 @@
   "low_since": 0.02956,
   "alert_count": 2
  },
- "UNIUSDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 35,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 4.894,
-  "high_since": 4.894,
-  "low_since": 4.894,
-  "alert_count": 2
- },
- "XAUTUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 20,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-27T08:09:27.175796+00:00",
-  "pool_entry_price": 3656.56,
-  "high_since": 3656.56,
-  "low_since": 3656.56,
-  "alert_count": 2
- },
- "PEPEUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 0,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 3.57e-06,
-  "high_since": 3.57e-06,
-  "low_since": 3.57e-06,
-  "alert_count": 2
- },
  "DOGEUSDT": {
   "grade": "C",
-  "total": -9,
+  "total": -4,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": -10,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 6,
   "pool_direction": "short",
   "pool_entry_ts": "2026-10-14T14:38:14.294136+00:00",
   "pool_entry_price": 0.08204,
@@ -259,65 +181,90 @@
   "low_since": 0.08204,
   "alert_count": 2
  },
- "RWUSDUSDT": {
-  "grade": "D",
-  "total": -46,
+ "PEPEUSDT": {
+  "grade": "B",
+  "total": 10,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": -72,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -1,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 3.57e-06,
+  "high_since": 3.57e-06,
+  "low_since": 3.57e-06,
+  "alert_count": 2
+ },
+ "RWUSDUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -16,
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
   "pool_entry_price": 1.0001,
   "high_since": 1.0001,
   "low_since": 1.0001,
-  "alert_count": 1
- },
- "IOTXUSDT": {
-  "grade": "B",
-  "total": 9,
-  "risk": 45,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 0
- },
- "SUIUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 4,
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-20T04:25:46.866377+00:00",
-  "pool_entry_price": 0.6956,
-  "high_since": 0.6956,
-  "low_since": 0.6956,
   "alert_count": 2
  },
- "TAOUSDT": {
-  "grade": "B",
-  "total": 5,
+ "ENAUSDT": {
+  "grade": "C",
+  "total": -8,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 9,
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-20T04:25:46.866377+00:00",
-  "pool_entry_price": 186.6,
-  "high_since": 186.6,
-  "low_since": 186.6,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 10,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-27T08:09:27.175796+00:00",
+  "pool_entry_price": 0.1069,
+  "high_since": 0.1069,
+  "low_since": 0.1069,
   "alert_count": 2
  },
- "SNDKBUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 2
+ "ALLOUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 2,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 0.1244,
+  "high_since": 0.1244,
+  "low_since": 0.1244,
+  "alert_count": 2
+ },
+ "SPCXBUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -7,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 133.89,
+  "high_since": 133.89,
+  "low_since": 133.89,
+  "alert_count": 2
+ },
+ "TRXUSDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 16,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.2634,
+  "high_since": 0.2634,
+  "low_since": 0.2634,
+  "alert_count": 2
  },
  "LTCUSDT": {
   "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 13,
+  "total": 4,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 24,
   "pool_direction": "long",
   "pool_entry_ts": "2026-10-28T19:25:56.241494+00:00",
   "pool_entry_price": 59.15,
@@ -325,64 +272,12 @@
   "low_since": 59.15,
   "alert_count": 2
  },
- "CRCLBUSDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": -3,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 48.49,
-  "high_since": 48.49,
-  "low_since": 48.49,
-  "alert_count": 2
- },
- "ADAUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 2,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.1515,
-  "high_since": 0.1515,
-  "low_since": 0.1515,
-  "alert_count": 2
- },
- "LINKUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 6,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-10-29T15:59:37.346401+00:00",
-  "pool_entry_price": 11.97,
-  "high_since": 11.97,
-  "low_since": 11.97,
-  "alert_count": 2
- },
- "FFUSDT": {
-  "grade": "C",
-  "total": -8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 4,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-04T09:36:45.095419+00:00",
-  "pool_entry_price": 0.09221,
-  "high_since": 0.09221,
-  "low_since": 0.09221,
-  "alert_count": 2
- },
  "SOXSBUSDT": {
   "grade": "B",
-  "total": 0,
+  "total": 10,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 2,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 0,
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
   "pool_entry_price": 53.17,
@@ -390,25 +285,12 @@
   "low_since": 53.17,
   "alert_count": 2
  },
- "MUBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 4,
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 665.28,
-  "high_since": 665.28,
-  "low_since": 665.28,
-  "alert_count": 2
- },
  "MSTRBUSDT": {
   "grade": "C",
-  "total": -2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 9,
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -9,
   "pool_direction": "short",
   "pool_entry_ts": "2026-11-17T19:53:02.915474+00:00",
   "pool_entry_price": 97.18,
@@ -416,11 +298,129 @@
   "low_since": 97.18,
   "alert_count": 2
  },
+ "UNIUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 17,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 4.894,
+  "high_since": 4.894,
+  "low_since": 4.894,
+  "alert_count": 2
+ },
+ "ANTBUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 6,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 124.51,
+  "high_since": 124.51,
+  "low_since": 124.51,
+  "alert_count": 2
+ },
+ "SUIUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 3,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-20T04:25:46.866377+00:00",
+  "pool_entry_price": 0.6956,
+  "high_since": 0.6956,
+  "low_since": 0.6956,
+  "alert_count": 2
+ },
+ "KORUBUSDT": {
+  "grade": "C",
+  "total": -15,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -2,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-29T20:54:53.772714+00:00",
+  "pool_entry_price": 6.78,
+  "high_since": 6.78,
+  "low_since": 6.78,
+  "alert_count": 2
+ },
+ "SNDKBUSDT": {
+  "grade": "C",
+  "total": -5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 16
+ },
+ "SHELLUSDT": {
+  "grade": "B",
+  "total": 21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 2
+ },
+ "GT_USDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -27,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 6.44,
+  "high_since": 6.44,
+  "low_since": 6.44,
+  "alert_count": 2
+ },
+ "CRCLBUSDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -7,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 48.49,
+  "high_since": 48.49,
+  "low_since": 48.49,
+  "alert_count": 2
+ },
+ "LINKUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 4,
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-10-29T15:59:37.346401+00:00",
+  "pool_entry_price": 11.97,
+  "high_since": 11.97,
+  "low_since": 11.97,
+  "alert_count": 2
+ },
+ "TAOUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 26,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-20T04:25:46.866377+00:00",
+  "pool_entry_price": 186.6,
+  "high_since": 186.6,
+  "low_since": 186.6,
+  "alert_count": 2
+ },
  "FETUSDT": {
   "grade": "B",
-  "total": 24,
+  "total": 12,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "dom": 41,
   "pool_direction": "short",
   "pool_entry_ts": "2026-11-25T14:53:36.434010+00:00",
@@ -429,32 +429,12 @@
   "low_since": 0.1018,
   "alert_count": 2
  },
- "ANTBUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": -6,
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 124.51,
-  "high_since": 124.51,
-  "low_since": 124.51,
-  "alert_count": 2
- },
- "PORTALUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 2
- },
  "PAXGUSDT": {
-  "grade": "B",
-  "total": 3,
+  "grade": "C",
+  "total": -19,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 2,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 12,
   "pool_direction": "long",
   "pool_entry_ts": "2026-11-27T08:09:27.175796+00:00",
   "pool_entry_price": 3652.16,
@@ -462,62 +442,38 @@
   "low_since": 3652.16,
   "alert_count": 2
  },
- "ALGOUSDT": {
+ "MUBUSDT": {
+  "grade": "C",
+  "total": -4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 9,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 665.28,
+  "high_since": 665.28,
+  "low_since": 665.28,
+  "alert_count": 2
+ },
+ "ADAUSDT": {
   "grade": "C",
   "total": -8,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 2,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 18,
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.0819,
-  "high_since": 0.0819,
-  "low_since": 0.0819,
-  "alert_count": 2
- },
- "AAVEUSDT": {
-  "grade": "B",
-  "total": 9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 23,
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-29T12:37:24.350097+00:00",
-  "pool_entry_price": 91.07,
-  "high_since": 91.07,
-  "low_since": 91.07,
-  "alert_count": 2
- },
- "KORUBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "dom": 3,
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-29T20:54:53.772714+00:00",
-  "pool_entry_price": 6.78,
-  "high_since": 6.78,
-  "low_since": 6.78,
-  "alert_count": 2
- },
- "WLDUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-27T08:09:27.175796+00:00",
-  "pool_entry_price": 0.2534,
-  "high_since": 0.2534,
-  "low_since": 0.2534,
+  "pool_entry_price": 0.1515,
+  "high_since": 0.1515,
+  "low_since": 0.1515,
   "alert_count": 2
  },
  "GOOGLBUSDT": {
-  "grade": "C",
-  "total": -6,
+  "grade": "B",
+  "total": 1,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": -8,
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-04T09:36:45.095419+00:00",
   "pool_entry_price": 286.02,
@@ -525,23 +481,31 @@
   "low_since": 286.02,
   "alert_count": 2
  },
- "AVAXUSDT": {
-  "grade": "C",
-  "total": -1,
+ "AAVEUSDT": {
+  "grade": "B",
+  "total": 6,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 6.672,
-  "high_since": 6.672,
-  "low_since": 6.672,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 44,
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-29T12:37:24.350097+00:00",
+  "pool_entry_price": 91.07,
+  "high_since": 91.07,
+  "low_since": 91.07,
   "alert_count": 2
+ },
+ "UMAUSDT": {
+  "grade": "B",
+  "total": 4,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "dom": 2
  },
  "INITUSDT": {
   "grade": "B",
-  "total": 4,
+  "total": 6,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
   "pool_entry_price": 0.12516,
@@ -549,65 +513,11 @@
   "low_since": 0.12516,
   "alert_count": 2
  },
- "ONDOUSDT": {
-  "grade": "D",
-  "total": -34,
-  "risk": 15,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.23,
-  "high_since": 0.23,
-  "low_since": 0.23,
-  "alert_count": 1
- },
- "KATUSDT": {
-  "grade": "C",
-  "total": -12,
-  "risk": 45,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 0.00234,
-  "high_since": 0.00234,
-  "low_since": 0.00234,
-  "alert_count": 2
- },
- "PUMPUSDT": {
-  "grade": "B",
-  "total": 14,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 0.002397,
-  "high_since": 0.002397,
-  "low_since": 0.002397,
-  "alert_count": 2
- },
- "QQQBUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 647.05,
-  "high_since": 647.05,
-  "low_since": 647.05,
-  "alert_count": 2
- },
- "ZETA_USDT": {
-  "grade": "C",
-  "total": -11,
-  "risk": 45,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
  "PONS_USDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "grade": "C",
+  "total": -18,
+  "risk": 45,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
   "pool_entry_price": 0.13586,
@@ -615,119 +525,11 @@
   "low_since": 0.13586,
   "alert_count": 2
  },
- "HEIUSDT": {
-  "grade": "C",
-  "total": -8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.054,
-  "high_since": 0.054,
-  "low_since": 0.054,
-  "alert_count": 2
- },
- "TRUMPUSDT": {
-  "grade": "B",
-  "total": 20,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.683,
-  "high_since": 0.683,
-  "low_since": 0.683,
-  "alert_count": 2
- },
- "ZROUSDT": {
-  "grade": "B",
-  "total": 12,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
-  "pool_entry_price": 1.08,
-  "high_since": 1.08,
-  "low_since": 1.08,
-  "alert_count": 2
- },
- "HBARUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-23T13:58:43.760368+00:00",
-  "pool_entry_price": 0.05456,
-  "high_since": 0.05456,
-  "low_since": 0.05456,
-  "alert_count": 2
- },
- "INJUSDT": {
-  "grade": "B",
-  "total": 14,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 4.924,
-  "high_since": 4.924,
-  "low_since": 4.924,
-  "alert_count": 2
- },
- "NILUSDT": {
-  "grade": "C",
-  "total": -5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.04531,
-  "high_since": 0.04531,
-  "low_since": 0.04531,
-  "alert_count": 2
- },
- "CKBUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-05T17:56:39.377623+00:00",
-  "pool_entry_price": 0.001722,
-  "high_since": 0.001722,
-  "low_since": 0.001722,
-  "alert_count": 2
- },
- "XLMUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.1263,
-  "high_since": 0.1263,
-  "low_since": 0.1263,
-  "alert_count": 2
- },
- "GT_USDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 6.44,
-  "high_since": 6.44,
-  "low_since": 6.44,
-  "alert_count": 2
- },
  "XPLUSDT": {
   "grade": "B",
-  "total": 7,
+  "total": 17,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-11-14T19:53:21.128936+00:00",
   "pool_entry_price": 0.04495,
@@ -735,23 +537,47 @@
   "low_since": 0.04495,
   "alert_count": 2
  },
- "BCHUSDT": {
-  "grade": "C",
-  "total": -7,
+ "WLDUSDT": {
+  "grade": "B",
+  "total": 2,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 193.1,
-  "high_since": 193.1,
-  "low_since": 168.6,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-27T08:09:27.175796+00:00",
+  "pool_entry_price": 0.2534,
+  "high_since": 0.2534,
+  "low_since": 0.2534,
+  "alert_count": 2
+ },
+ "CKBUSDT": {
+  "grade": "B",
+  "total": 11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-05T17:56:39.377623+00:00",
+  "pool_entry_price": 0.001722,
+  "high_since": 0.001722,
+  "low_since": 0.001722,
+  "alert_count": 2
+ },
+ "ALGOUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 15,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.0819,
+  "high_since": 0.0819,
+  "low_since": 0.0819,
   "alert_count": 2
  },
  "APEUSDT": {
-  "grade": "C",
-  "total": -3,
+  "grade": "B",
+  "total": 4,
   "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
   "pool_entry_price": 0.0724,
@@ -759,245 +585,53 @@
   "low_since": 0.0724,
   "alert_count": 2
  },
- "SKHYBUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 130.06,
-  "high_since": 130.06,
-  "low_since": 130.06,
-  "alert_count": 2
- },
- "GRAMUSDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.79,
-  "high_since": 0.79,
-  "low_since": 0.79,
-  "alert_count": 2
- },
- "MONUSDT": {
+ "SYNUSDT": {
   "grade": "B",
-  "total": 9,
+  "total": 22,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "EWYBUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
-  "pool_entry_price": 145.95,
-  "high_since": 145.95,
-  "low_since": 145.95,
-  "alert_count": 2
- },
- "ARBUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T19:55:19.728767+00:00",
-  "pool_entry_price": 0.1201,
-  "high_since": 0.1201,
-  "low_since": 0.1201,
-  "alert_count": 2
- },
- "AEROUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.2975,
-  "high_since": 0.2975,
-  "low_since": 0.2975,
-  "alert_count": 2
- },
- "BTW_USDT": {
-  "grade": "B",
-  "total": 16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 2.4137,
-  "high_since": 2.4137,
-  "low_since": 2.4137,
-  "alert_count": 2
- },
- "NBISBUSDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 91.43,
-  "high_since": 91.43,
-  "low_since": 91.43,
-  "alert_count": 2
- },
- "QNTUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
-  "pool_entry_price": 134.85,
-  "high_since": 134.85,
-  "low_since": 134.85,
-  "alert_count": 2
- },
- "SNXXBUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 45,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "1000CHEEMSUSDT": {
+ "FFUSDT": {
   "grade": "C",
   "total": -19,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "BMTUSDT": {
-  "grade": "C",
-  "total": -3,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 0.01358,
-  "high_since": 0.01358,
-  "low_since": 0.01358,
+  "pool_entry_ts": "2026-12-04T09:36:45.095419+00:00",
+  "pool_entry_price": 0.09221,
+  "high_since": 0.09221,
+  "low_since": 0.09221,
   "alert_count": 2
  },
- "LIT_USDT": {
-  "grade": "B",
-  "total": 15,
+ "XLMUSDT": {
+  "grade": "C",
+  "total": -14,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ASTERUSDT": {
-  "grade": "B",
-  "total": 23,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
-  "pool_entry_price": 0.4701,
-  "high_since": 0.4701,
-  "low_since": 0.4701,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.1263,
+  "high_since": 0.1263,
+  "low_since": 0.1263,
   "alert_count": 2
  },
- "WINUSDT": {
+ "AVAXUSDT": {
   "grade": "B",
   "total": 9,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 4.394e-05,
-  "high_since": 4.394e-05,
-  "low_since": 4.394e-05,
-  "alert_count": 1
- },
- "FILUSDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.3923,
-  "high_since": 0.3923,
-  "low_since": 0.3923,
-  "alert_count": 2
- },
- "INTCBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 57.86,
-  "high_since": 57.86,
-  "low_since": 55.23,
-  "alert_count": 2
- },
- "MARSCOINUSDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.0348,
-  "high_since": 0.0348,
-  "low_since": 0.0348,
-  "alert_count": 2
- },
- "DOTUSDT": {
-  "grade": "B",
-  "total": 21,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.676,
-  "high_since": 0.676,
-  "low_since": 0.676,
-  "alert_count": 2
- },
- "OKB_USDT": {
-  "grade": "B",
-  "total": 8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "EVAA_USDT": {
-  "grade": "C",
-  "total": -21,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-14T15:03:31.423911+00:00",
-  "pool_entry_price": 1.7744,
-  "high_since": 1.7744,
-  "low_since": 1.7744,
-  "alert_count": 2
- },
- "TSLABUSDT": {
-  "grade": "C",
-  "total": -17,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 361.33,
-  "high_since": 361.33,
-  "low_since": 361.33,
+  "pool_entry_price": 6.672,
+  "high_since": 6.672,
+  "low_since": 6.672,
   "alert_count": 2
  },
  "MUUBUSDT": {
-  "grade": "B",
-  "total": 9,
-  "risk": 45,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "grade": "C",
+  "total": -7,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
   "pool_entry_price": 11.23,
@@ -1005,59 +639,161 @@
   "low_since": 11.23,
   "alert_count": 1
  },
- "RENDERUSDT": {
-  "grade": "A",
-  "total": 25,
+ "QQQBUSDT": {
+  "grade": "C",
+  "total": -18,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 1.132,
-  "high_since": 1.132,
-  "low_since": 1.132,
-  "alert_count": 1
- },
- "HOMEUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.00373,
-  "high_since": 0.00373,
-  "low_since": 0.00373,
-  "alert_count": 1
- },
- "WPAY_USDT": {
-  "grade": "B",
-  "total": 21,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-13T00:34:52.896683+00:00",
-  "pool_entry_price": 0.97269,
-  "high_since": 0.97269,
-  "low_since": 0.97269,
+  "pool_entry_price": 647.05,
+  "high_since": 647.05,
+  "low_since": 647.05,
   "alert_count": 2
  },
- "VVV_USDT": {
-  "grade": "B",
-  "total": 22,
+ "TRUMPUSDT": {
+  "grade": "C",
+  "total": -15,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.683,
+  "high_since": 0.683,
+  "low_since": 0.683,
+  "alert_count": 2
+ },
+ "API3USDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "PUMPUSDT": {
+  "grade": "C",
+  "total": -21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
-  "pool_entry_ts": "2026-11-04T09:11:41.013567+00:00",
-  "pool_entry_price": 24.436,
-  "high_since": 24.436,
-  "low_since": 24.436,
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 0.002397,
+  "high_since": 0.002397,
+  "low_since": 0.002397,
+  "alert_count": 2
+ },
+ "SNXXBUSDT": {
+  "grade": "C",
+  "total": -15,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "IOTXUSDT": {
+  "grade": "C",
+  "total": -6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "HBARUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-23T13:58:43.760368+00:00",
+  "pool_entry_price": 0.05456,
+  "high_since": 0.05456,
+  "low_since": 0.05456,
+  "alert_count": 2
+ },
+ "SKHYBUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 130.06,
+  "high_since": 130.06,
+  "low_since": 130.06,
+  "alert_count": 2
+ },
+ "SAPIENUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "1000CHEEMSUSDT": {
+  "grade": "B",
+  "total": 2,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "INJUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 4.924,
+  "high_since": 4.924,
+  "low_since": 4.924,
+  "alert_count": 2
+ },
+ "MONUSDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "EWYBUSDT": {
+  "grade": "B",
+  "total": 16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
+  "pool_entry_price": 145.95,
+  "high_since": 145.95,
+  "low_since": 145.95,
+  "alert_count": 2
+ },
+ "NOMUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "INTCBUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 57.86,
+  "high_since": 57.86,
+  "low_since": 55.23,
+  "alert_count": 2
+ },
+ "EVAA_USDT": {
+  "grade": "B",
+  "total": 5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-14T15:03:31.423911+00:00",
+  "pool_entry_price": 1.7744,
+  "high_since": 1.7744,
+  "low_since": 1.7744,
   "alert_count": 2
  },
  "SKYAI_USDT": {
   "grade": "B",
-  "total": 16,
+  "total": 11,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
   "pool_entry_price": 0.03859,
@@ -1065,101 +801,53 @@
   "low_since": 0.03859,
   "alert_count": 2
  },
- "SOMIUSDT": {
+ "VVV_USDT": {
   "grade": "C",
-  "total": -8,
+  "total": -11,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 0.1456,
-  "high_since": 0.1456,
-  "low_since": 0.1456,
+  "pool_entry_ts": "2026-11-04T09:11:41.013567+00:00",
+  "pool_entry_price": 24.436,
+  "high_since": 24.436,
+  "low_since": 24.436,
   "alert_count": 2
  },
- "TIAUSDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.226,
-  "high_since": 0.226,
-  "low_since": 0.226,
-  "alert_count": 2
- },
- "ICPUSDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
-  "pool_entry_price": 1.953,
-  "high_since": 1.953,
-  "low_since": 1.953,
-  "alert_count": 2
- },
- "FIDAUSDT": {
+ "LIT_USDT": {
   "grade": "C",
-  "total": -1,
+  "total": -3,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "AKE_USDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.0005182,
-  "high_since": 0.0005182,
-  "low_since": 0.0005182,
-  "alert_count": 2
- },
- "WBTCUSDT": {
-  "grade": "C",
-  "total": -10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 47422.87,
-  "high_since": 47422.87,
-  "low_since": 47422.87,
-  "alert_count": 2
- },
- "DGAI_USDT": {
+ "GRAMUSDT": {
   "grade": "C",
   "total": -4,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-21T22:25:36.451716+00:00",
-  "pool_entry_price": 0.7912,
-  "high_since": 0.7912,
-  "low_since": 0.7912,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 0.79,
+  "high_since": 0.79,
+  "low_since": 0.79,
   "alert_count": 2
  },
- "PENGUUSDT": {
-  "grade": "B",
-  "total": 9,
+ "SEIUSDT": {
+  "grade": "C",
+  "total": -13,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.00327,
-  "high_since": 0.00327,
-  "low_since": 0.00327,
+  "pool_entry_price": 0.02799,
+  "high_since": 0.02799,
+  "low_since": 0.02799,
   "alert_count": 2
  },
  "CHIPUSDT": {
-  "grade": "B",
-  "total": 23,
+  "grade": "C",
+  "total": -17,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
   "pool_entry_price": 0.02997,
@@ -1167,185 +855,47 @@
   "low_since": 0.02997,
   "alert_count": 2
  },
- "BNCBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 2.72,
-  "high_since": 2.72,
-  "low_since": 2.72,
-  "alert_count": 2
- },
- "ZAMAUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
-  "pool_entry_price": 0.04473,
-  "high_since": 0.04473,
-  "low_since": 0.04473,
-  "alert_count": 2
- },
- "NVDAG_USDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "NMRUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "COINBUSDT": {
+ "ZROUSDT": {
   "grade": "C",
-  "total": -5,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 102.98,
-  "high_since": 102.98,
-  "low_since": 102.98,
-  "alert_count": 2
- },
- "BIOUSDT": {
-  "grade": "B",
-  "total": 11,
+  "total": -7,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "OPUSDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.0605,
-  "high_since": 0.0605,
-  "low_since": 0.0605,
+  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
+  "pool_entry_price": 1.08,
+  "high_since": 1.08,
+  "low_since": 1.08,
   "alert_count": 2
  },
- "TRUST_USDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.0667,
-  "high_since": 0.0667,
-  "low_since": 0.0667,
-  "alert_count": 1
- },
- "POLUSDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-03T18:12:48.296152+00:00",
-  "pool_entry_price": 0.06816,
-  "high_since": 0.06816,
-  "low_since": 0.06816,
-  "alert_count": 2
- },
- "TQQQBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-29T20:54:53.772714+00:00",
-  "pool_entry_price": 50.17,
-  "high_since": 50.17,
-  "low_since": 50.17,
-  "alert_count": 2
- },
- "TREEUSDT": {
+ "TSLABUSDT": {
   "grade": "C",
-  "total": -3,
+  "total": -10,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "DASHUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 27.67,
-  "high_since": 27.67,
-  "low_since": 27.67,
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 361.33,
+  "high_since": 361.33,
+  "low_since": 361.33,
   "alert_count": 2
  },
- "MOVRUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "PEARL_USDT": {
-  "grade": "B",
-  "total": 9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-28T01:28:57.823132+00:00",
-  "pool_entry_price": 1.65,
-  "high_since": 1.65,
-  "low_since": 1.65,
-  "alert_count": 2
- },
- "WLFIUSDT": {
+ "BCHUSDT": {
   "grade": "C",
-  "total": -8,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.0075,
-  "high_since": 0.0075,
-  "low_since": 0.0075,
-  "alert_count": 2
- },
- "LAUSDT": {
-  "grade": "A",
-  "total": 29,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.0314,
-  "high_since": 0.0347,
-  "low_since": 0.0314,
-  "alert_count": 0
- },
- "牛来USDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.03118,
-  "high_since": 0.03118,
-  "low_since": 0.03118,
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 193.1,
+  "high_since": 193.1,
+  "low_since": 168.6,
   "alert_count": 2
  },
  "APTUSDT": {
-  "grade": "B",
-  "total": 11,
+  "grade": "C",
+  "total": -7,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
   "pool_entry_price": 0.3804,
@@ -1353,71 +903,713 @@
   "low_since": 0.3804,
   "alert_count": 2
  },
- "PIEVERSE_USDT": {
+ "QNTUSDT": {
+  "grade": "C",
+  "total": -6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
+  "pool_entry_price": 134.85,
+  "high_since": 134.85,
+  "low_since": 134.85,
+  "alert_count": 2
+ },
+ "LAUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 0.0314,
+  "high_since": 0.0347,
+  "low_since": 0.0314,
+  "alert_count": 1
+ },
+ "ONDOUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 0.23,
+  "high_since": 0.23,
+  "low_since": 0.23,
+  "alert_count": 2
+ },
+ "NILUSDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.04531,
+  "high_since": 0.04531,
+  "low_since": 0.04531,
+  "alert_count": 2
+ },
+ "OKB_USDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "PORTALUSDT": {
   "grade": "C",
   "total": -3,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "KATUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
-  "pool_entry_ts": "2026-11-09T16:24:08.789844+00:00",
-  "pool_entry_price": 2.0643,
-  "high_since": 2.0643,
-  "low_since": 2.0643,
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 0.00234,
+  "high_since": 0.00234,
+  "low_since": 0.00234,
   "alert_count": 2
  },
- "MEMEUSDT": {
-  "grade": "B",
-  "total": 14,
+ "WPAY_USDT": {
+  "grade": "C",
+  "total": -16,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-13T00:34:52.896683+00:00",
+  "pool_entry_price": 0.97269,
+  "high_since": 0.97269,
+  "low_since": 0.97269,
+  "alert_count": 2
  },
- "TSMBUSDT": {
+ "TQQQBUSDT": {
+  "grade": "C",
+  "total": -22,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-29T20:54:53.772714+00:00",
+  "pool_entry_price": 50.17,
+  "high_since": 50.17,
+  "low_since": 50.17,
+  "alert_count": 2
+ },
+ "NVDAG_USDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "JTOUSDT": {
+  "grade": "B",
+  "total": 7,
+  "risk": 45,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 0.1572,
+  "high_since": 0.1572,
+  "low_since": 0.1572,
+  "alert_count": 2
+ },
+ "DOTUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.676,
+  "high_since": 0.676,
+  "low_since": 0.676,
+  "alert_count": 2
+ },
+ "NBISBUSDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 91.43,
+  "high_since": 91.43,
+  "low_since": 91.43,
+  "alert_count": 2
+ },
+ "TIAUSDT": {
+  "grade": "C",
+  "total": -4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.226,
+  "high_since": 0.226,
+  "low_since": 0.226,
+  "alert_count": 2
+ },
+ "ARBUSDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T19:55:19.728767+00:00",
+  "pool_entry_price": 0.1201,
+  "high_since": 0.1201,
+  "low_since": 0.1201,
+  "alert_count": 2
+ },
+ "KITEUSDT": {
+  "grade": "B",
+  "total": 24,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
+  "pool_entry_price": 0.0977,
+  "high_since": 0.0977,
+  "low_since": 0.0977,
+  "alert_count": 2
+ },
+ "RENDERUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 1.132,
+  "high_since": 1.132,
+  "low_since": 1.132,
+  "alert_count": 2
+ },
+ "FILUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.3923,
+  "high_since": 0.3923,
+  "low_since": 0.3923,
+  "alert_count": 2
+ },
+ "NMRUSDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MEMEUSDT": {
+  "grade": "C",
+  "total": -4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MARSCOINUSDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 0.0348,
+  "high_since": 0.0348,
+  "low_since": 0.0348,
+  "alert_count": 2
+ },
+ "RAIN_USDT": {
+  "grade": "B",
+  "total": 12,
+  "risk": 45,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ZAMAUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
+  "pool_entry_price": 0.04473,
+  "high_since": 0.04473,
+  "low_since": 0.04473,
+  "alert_count": 2
+ },
+ "DGAI_USDT": {
+  "grade": "B",
+  "total": 5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-21T22:25:36.451716+00:00",
+  "pool_entry_price": 0.7912,
+  "high_since": 0.7912,
+  "low_since": 0.7912,
+  "alert_count": 2
+ },
+ "HEIUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.054,
+  "high_since": 0.054,
+  "low_since": 0.054,
+  "alert_count": 2
+ },
+ "ASTERUSDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
+  "pool_entry_price": 0.4701,
+  "high_since": 0.4701,
+  "low_since": 0.4701,
+  "alert_count": 2
+ },
+ "PENGUUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.00327,
+  "high_since": 0.00327,
+  "low_since": 0.00327,
+  "alert_count": 2
+ },
+ "RADUSDT": {
+  "grade": "B",
+  "total": 4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T09:06:50.951650+00:00",
+  "pool_entry_price": 0.138,
+  "high_since": 0.138,
+  "low_since": 0.138,
+  "alert_count": 2
+ },
+ "AVGOBUSDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MUG_USDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 662.32,
+  "high_since": 662.32,
+  "low_since": 662.32,
+  "alert_count": 2
+ },
+ "BNCBUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 2.72,
+  "high_since": 2.72,
+  "low_since": 2.72,
+  "alert_count": 2
+ },
+ "ICPUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
+  "pool_entry_price": 1.953,
+  "high_since": 1.953,
+  "low_since": 1.953,
+  "alert_count": 2
+ },
+ "COINBUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 102.98,
+  "high_since": 102.98,
+  "low_since": 102.98,
+  "alert_count": 2
+ },
+ "POLUSDT": {
+  "grade": "C",
+  "total": -6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-03T18:12:48.296152+00:00",
+  "pool_entry_price": 0.06816,
+  "high_since": 0.06816,
+  "low_since": 0.06816,
+  "alert_count": 2
+ },
+ "WOOUSDT": {
+  "grade": "A",
+  "total": 25,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 0.01276,
+  "high_since": 0.01276,
+  "low_since": 0.01276,
+  "alert_count": 1
+ },
+ "AVGOG_USDT": {
   "grade": "B",
   "total": 1,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 314.97,
+  "high_since": 314.97,
+  "low_since": 305.7,
+  "alert_count": 1
+ },
+ "AEROUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 340.47,
-  "high_since": 340.47,
-  "low_since": 340.47,
+  "pool_entry_price": 0.2975,
+  "high_since": 0.2975,
+  "low_since": 0.2975,
   "alert_count": 2
  },
- "XTEN_USDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+ "MOVRUSDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "ESPUSDT": {
-  "grade": "B",
-  "total": 8,
+ "PEARL_USDT": {
+  "grade": "C",
+  "total": -1,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-28T01:28:57.823132+00:00",
+  "pool_entry_price": 1.65,
+  "high_since": 1.65,
+  "low_since": 1.65,
+  "alert_count": 2
+ },
+ "SOMIUSDT": {
+  "grade": "C",
+  "total": -21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 0.10855,
-  "high_since": 0.10855,
-  "low_since": 0.10855,
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 0.1456,
+  "high_since": 0.1456,
+  "low_since": 0.1456,
   "alert_count": 2
  },
- "BANANAS31USDT": {
+ "BTW_USDT": {
   "grade": "B",
-  "total": 2,
+  "total": 13,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 2.4137,
+  "high_since": 2.4137,
+  "low_since": 2.4137,
+  "alert_count": 2
+ },
+ "SPYG_USDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "SOXLG_USDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AIGENSYNUSDT": {
+  "grade": "B",
+  "total": 1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BLESS_USDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 45,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 0.018238,
+  "high_since": 0.018238,
+  "low_since": 0.018238,
+  "alert_count": 2
+ },
+ "牛来USDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.03118,
+  "high_since": 0.03118,
+  "low_since": 0.03118,
+  "alert_count": 2
+ },
+ "ZETA_USDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "QQQG_USDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AKE_USDT": {
+  "grade": "B",
+  "total": 3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 0.0005182,
+  "high_since": 0.0005182,
+  "low_since": 0.0005182,
+  "alert_count": 2
+ },
+ "SKLUSDT": {
+  "grade": "A",
+  "total": 27,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 0.00267,
+  "high_since": 0.00267,
+  "low_since": 0.00267,
+  "alert_count": 0
+ },
+ "BMTUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 0.01358,
+  "high_since": 0.01358,
+  "low_since": 0.01358,
+  "alert_count": 2
+ },
+ "OPUSDT": {
+  "grade": "C",
+  "total": -5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.0605,
+  "high_since": 0.0605,
+  "low_since": 0.0605,
+  "alert_count": 2
+ },
+ "WLFIUSDT": {
+  "grade": "C",
+  "total": -21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.004886,
-  "high_since": 0.004886,
-  "low_since": 0.004886,
+  "pool_entry_price": 0.0075,
+  "high_since": 0.0075,
+  "low_since": 0.0075,
+  "alert_count": 2
+ },
+ "AMDG_USDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 444.24,
+  "high_since": 444.24,
+  "low_since": 444.24,
   "alert_count": 1
+ },
+ "POWER_USDT": {
+  "grade": "B",
+  "total": 16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.15814,
+  "high_since": 0.15814,
+  "low_since": 0.15814,
+  "alert_count": 1
+ },
+ "WBTCUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 47422.87,
+  "high_since": 47422.87,
+  "low_since": 47422.87,
+  "alert_count": 2
+ },
+ "RITUAL_USDT": {
+  "grade": "B",
+  "total": 10,
+  "risk": 45,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "SQQQBUSDT": {
+  "grade": "B",
+  "total": 17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
+  "pool_entry_price": 46.28,
+  "high_since": 46.28,
+  "low_since": 46.28,
+  "alert_count": 1
+ },
+ "CC_USDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MSFTG_USDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 468.49,
+  "high_since": 468.49,
+  "low_since": 468.49,
+  "alert_count": 2
+ },
+ "TSLAG_USDT": {
+  "grade": "C",
+  "total": -22,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 361.24,
+  "high_since": 361.24,
+  "low_since": 361.24,
+  "alert_count": 1
+ },
+ "ESPUSDT": {
+  "grade": "D",
+  "total": -27,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 0.09319,
+  "high_since": 0.09319,
+  "low_since": 0.09319,
+  "alert_count": 1
+ },
+ "BIOUSDT": {
+  "grade": "C",
+  "total": -6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "LITEBUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AMDBUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "XVGUSDT": {
+  "grade": "C",
+  "total": -15,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 0.001594,
+  "high_since": 0.001594,
+  "low_since": 0.001594,
+  "alert_count": 2
+ },
+ "TSMBUSDT": {
+  "grade": "D",
+  "total": -26,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 325.36,
+  "high_since": 325.36,
+  "low_since": 325.36,
+  "alert_count": 1
+ },
+ "AAPLG_USDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
  "JSTUSDT": {
   "grade": "C",
-  "total": -24,
+  "total": -4,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
   "pool_entry_price": 0.14275,
@@ -1425,47 +1617,89 @@
   "low_since": 0.14275,
   "alert_count": 2
  },
- "IOUSDT": {
+ "PIEVERSE_USDT": {
   "grade": "B",
-  "total": 21,
+  "total": 7,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.0809,
-  "high_since": 0.0809,
-  "low_since": 0.0695,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-09T16:24:08.789844+00:00",
+  "pool_entry_price": 2.0643,
+  "high_since": 2.0643,
+  "low_since": 2.0643,
   "alert_count": 2
  },
- "AMDBUSDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "OPGUSDT": {
-  "grade": "C",
-  "total": -7,
+ "SUSHIUSDT": {
+  "grade": "B",
+  "total": 3,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 0.1307,
+  "high_since": 0.1307,
+  "low_since": 0.1307,
+  "alert_count": 1
+ },
+ "CASHCAT_USDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 0.0447,
+  "high_since": 0.0447,
+  "low_since": 0.0447,
+  "alert_count": 2
+ },
+ "MMTUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-16T19:46:17.546249+00:00",
+  "pool_entry_price": 0.1095,
+  "high_since": 0.1095,
+  "low_since": 0.1095,
+  "alert_count": 2
+ },
+ "SNDKG_USDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 86.09,
+  "high_since": 86.09,
+  "low_since": 86.09,
+  "alert_count": 2
+ },
+ "SPCXG_USDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "DASHUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.1135,
-  "high_since": 0.1135,
-  "low_since": 0.1135,
+  "pool_entry_price": 27.67,
+  "high_since": 27.67,
+  "low_since": 27.67,
   "alert_count": 2
- },
- "AVGOBUSDT": {
-  "grade": "B",
-  "total": 16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
  },
  "ARUSDT": {
   "grade": "B",
-  "total": 10,
+  "total": 1,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
   "pool_entry_price": 1.814,
@@ -1475,9 +1709,9 @@
  },
  "CAKEUSDT": {
   "grade": "B",
-  "total": 5,
+  "total": 12,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
   "pool_entry_price": 1.356,
@@ -1485,653 +1719,23 @@
   "low_since": 1.356,
   "alert_count": 2
  },
- "STXUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.2119,
-  "high_since": 0.2119,
-  "low_since": 0.2119,
-  "alert_count": 2
- },
- "MUBARAKUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.02379,
-  "high_since": 0.02379,
-  "low_since": 0.02379,
-  "alert_count": 2
- },
- "SEIUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.02799,
-  "high_since": 0.02799,
-  "low_since": 0.02799,
-  "alert_count": 2
- },
- "JOEUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.0165,
-  "high_since": 0.0165,
-  "low_since": 0.0165,
-  "alert_count": 1
- },
- "SENTUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.02461,
-  "high_since": 0.02461,
-  "low_since": 0.02461,
-  "alert_count": 2
- },
- "KITEUSDT": {
-  "grade": "B",
-  "total": 18,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
-  "pool_entry_price": 0.0977,
-  "high_since": 0.0977,
-  "low_since": 0.0977,
-  "alert_count": 2
- },
- "XVGUSDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 65,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 0.001594,
-  "high_since": 0.001594,
-  "low_since": 0.001594,
-  "alert_count": 2
- },
- "ETHFIUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.4505,
-  "high_since": 0.465,
-  "low_since": 0.4505,
-  "alert_count": 2
- },
- "SPYG_USDT": {
-  "grade": "C",
-  "total": -3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MUG_USDT": {
-  "grade": "B",
-  "total": 8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 662.32,
-  "high_since": 662.32,
-  "low_since": 662.32,
-  "alert_count": 2
- },
- "SOXLG_USDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SHIBUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 2.91e-06,
-  "high_since": 2.91e-06,
-  "low_since": 2.91e-06,
-  "alert_count": 2
- },
- "MMTUSDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-16T19:46:17.546249+00:00",
-  "pool_entry_price": 0.1095,
-  "high_since": 0.1095,
-  "low_since": 0.1095,
-  "alert_count": 2
- },
- "BSV_USDT": {
-  "grade": "C",
-  "total": -10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 14.51,
-  "high_since": 14.51,
-  "low_since": 14.51,
-  "alert_count": 2
- },
- "CRVUSDT": {
-  "grade": "B",
-  "total": 17,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.1267,
-  "high_since": 0.1267,
-  "low_since": 0.1267,
-  "alert_count": 2
- },
- "PENDLEUSDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 1.23,
-  "high_since": 1.23,
-  "low_since": 1.23,
-  "alert_count": 2
- },
- "CC_USDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CASHCAT_USDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 0.0447,
-  "high_since": 0.0447,
-  "low_since": 0.0447,
-  "alert_count": 2
- },
- "WIFUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.1312,
-  "high_since": 0.1312,
-  "low_since": 0.1312,
-  "alert_count": 2
- },
- "WOOUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "AVGOG_USDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 314.97,
-  "high_since": 314.97,
-  "low_since": 305.7,
-  "alert_count": 1
- },
- "PLUMEUSDT": {
-  "grade": "B",
-  "total": 9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.0109,
-  "high_since": 0.0109,
-  "low_since": 0.0109,
-  "alert_count": 2
- },
- "SNDKG_USDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 86.09,
-  "high_since": 86.09,
-  "low_since": 86.09,
-  "alert_count": 2
- },
- "IOTAUSDT": {
-  "grade": "C",
-  "total": -10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.0279,
-  "high_since": 0.0279,
-  "low_since": 0.0279,
-  "alert_count": 2
- },
- "ZENUSDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 3.378,
-  "high_since": 3.378,
-  "low_since": 3.378,
-  "alert_count": 2
- },
- "币安人生USDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 0.4728,
-  "high_since": 0.4728,
-  "low_since": 0.4728,
-  "alert_count": 2
- },
- "VIRTUALUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-29T12:37:24.350097+00:00",
-  "pool_entry_price": 0.3469,
-  "high_since": 0.3469,
-  "low_since": 0.3469,
-  "alert_count": 2
- },
- "SPYBUSDT": {
-  "grade": "C",
-  "total": -3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 722.16,
-  "high_since": 722.16,
-  "low_since": 722.16,
-  "alert_count": 2
- },
  "BMNRBUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 11.21,
-  "high_since": 11.21,
-  "low_since": 11.21,
-  "alert_count": 2
- },
- "RAYUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 1.2731,
-  "high_since": 1.2731,
-  "low_since": 1.2731,
-  "alert_count": 2
- },
- "ETCUSDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 4.98,
-  "high_since": 4.98,
-  "low_since": 4.35,
-  "alert_count": 2
- },
- "LITEBUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SAGAUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.01221,
-  "high_since": 0.01221,
-  "low_since": 0.01221,
-  "alert_count": 2
- },
- "AMDG_USDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 444.24,
-  "high_since": 444.24,
-  "low_since": 444.24,
-  "alert_count": 1
- },
- "QQQG_USDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SQQQBUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
-  "pool_entry_price": 46.28,
-  "high_since": 46.28,
-  "low_since": 46.28,
-  "alert_count": 1
- },
- "PROMUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T07:12:49.246019+00:00",
-  "pool_entry_price": 4.451,
-  "high_since": 4.451,
-  "low_since": 4.451,
-  "alert_count": 2
- },
- "EULUSDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-30T02:32:37.018403+00:00",
-  "pool_entry_price": 0.868,
-  "high_since": 0.868,
-  "low_since": 0.868,
-  "alert_count": 2
- },
- "AUCTIONUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ORDIUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 2.276,
-  "high_since": 2.276,
-  "low_since": 2.276,
-  "alert_count": 2
- },
- "H_USDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.004212,
-  "high_since": 0.004212,
-  "low_since": 0.004212,
-  "alert_count": 2
- },
- "MORPHOUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-03T18:12:48.296152+00:00",
-  "pool_entry_price": 1.605,
-  "high_since": 1.605,
-  "low_since": 1.605,
-  "alert_count": 2
- },
- "BLESS_USDT": {
-  "grade": "B",
-  "total": 8,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 0.018238,
-  "high_since": 0.018238,
-  "low_since": 0.018238,
-  "alert_count": 2
- },
- "EIGENUSDT": {
-  "grade": "B",
-  "total": 16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-20T13:29:12.296012+00:00",
-  "pool_entry_price": 0.1175,
-  "high_since": 0.1175,
-  "low_since": 0.1175,
-  "alert_count": 2
- },
- "ZKUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
-  "pool_entry_price": 0.00703,
-  "high_since": 0.00703,
-  "low_since": 0.00703,
-  "alert_count": 2
- },
- "KAS_USDT": {
-  "grade": "C",
-  "total": -16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "DRV_USDT": {
-  "grade": "C",
-  "total": -12,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-21T02:45:48.923898+00:00",
-  "pool_entry_price": 0.27202,
-  "high_since": 0.27202,
-  "low_since": 0.27202,
-  "alert_count": 2
- },
- "OPENAI_USDT": {
-  "grade": "B",
-  "total": 22,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CBRSBUSDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T22:53:15.110182+00:00",
-  "pool_entry_price": 107.91,
-  "high_since": 107.91,
-  "low_since": 107.91,
-  "alert_count": 1
- },
- "HOODBUSDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "REZUSDT": {
   "grade": "A",
-  "total": 25,
+  "total": 27,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.002636,
-  "high_since": 0.002636,
-  "low_since": 0.002636,
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 11.91,
+  "high_since": 11.91,
+  "low_since": 11.91,
   "alert_count": 1
- },
- "CHZUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.0089,
-  "high_since": 0.0089,
-  "low_since": 0.0089,
-  "alert_count": 2
- },
- "MRVLBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 144.89,
-  "high_since": 144.89,
-  "low_since": 144.89,
-  "alert_count": 2
- },
- "KAITOUSDT": {
-  "grade": "B",
-  "total": 14,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.1127,
-  "high_since": 0.1127,
-  "low_since": 0.1127,
-  "alert_count": 2
- },
- "ATOMUSDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.936,
-  "high_since": 0.936,
-  "low_since": 0.936,
-  "alert_count": 2
- },
- "MBLUSDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 0.000494,
-  "high_since": 0.000494,
-  "low_since": 0.000494,
-  "alert_count": 1
- },
- "ANTG_USDT": {
-  "grade": "B",
-  "total": 18,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "BABYUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "BTTCUSDT": {
-  "grade": "B",
-  "total": 16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 3e-07,
-  "high_since": 3.4e-07,
-  "low_since": 3e-07,
-  "alert_count": 3
- },
- "SPCXG_USDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
  },
  "NIGHTUSDT": {
   "grade": "C",
-  "total": -4,
+  "total": -19,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
   "pool_entry_price": 0.04315,
@@ -2139,29 +1743,293 @@
   "low_since": 0.04315,
   "alert_count": 2
  },
- "BOMEUSDT": {
+ "币安人生USDT": {
   "grade": "B",
-  "total": 2,
+  "total": 3,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.000377,
-  "high_since": 0.000377,
-  "low_since": 0.000377,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 0.4728,
+  "high_since": 0.4728,
+  "low_since": 0.4728,
   "alert_count": 2
  },
- "RIFUSDT": {
+ "MINIMAXG_USDT": {
   "grade": "B",
-  "total": 2,
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 21.85,
+  "high_since": 21.85,
+  "low_since": 21.85,
+  "alert_count": 2
+ },
+ "WIFUSDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.1312,
+  "high_since": 0.1312,
+  "low_since": 0.1312,
+  "alert_count": 2
+ },
+ "ONGUSDT": {
+  "grade": "B",
+  "total": 6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 0.05103,
+  "high_since": 0.05103,
+  "low_since": 0.05103,
+  "alert_count": 2
+ },
+ "MORPHOUSDT": {
+  "grade": "B",
+  "total": 8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-03T18:12:48.296152+00:00",
+  "pool_entry_price": 1.605,
+  "high_since": 1.605,
+  "low_since": 1.605,
+  "alert_count": 2
+ },
+ "CBRSBUSDT": {
+  "grade": "C",
+  "total": -13,
   "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T22:53:15.110182+00:00",
+  "pool_entry_price": 107.91,
+  "high_since": 107.91,
+  "low_since": 107.91,
+  "alert_count": 1
+ },
+ "RLCUSDT": {
+  "grade": "C",
+  "total": -4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "METAG_USDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "SHIBUSDT": {
+  "grade": "B",
+  "total": 1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 2.91e-06,
+  "high_since": 2.91e-06,
+  "low_since": 2.91e-06,
+  "alert_count": 2
+ },
+ "SXTUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 0.00862,
+  "high_since": 0.00862,
+  "low_since": 0.00715,
+  "alert_count": 2
+ },
+ "GF_USDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ANTG_USDT": {
+  "grade": "C",
+  "total": -5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "EULUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-30T02:32:37.018403+00:00",
+  "pool_entry_price": 0.868,
+  "high_since": 0.868,
+  "low_since": 0.868,
+  "alert_count": 2
+ },
+ "KAVAUSDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 0.02239,
+  "high_since": 0.02239,
+  "low_since": 0.02239,
+  "alert_count": 2
+ },
+ "SENTUSDT": {
+  "grade": "B",
+  "total": 10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 0.02461,
+  "high_since": 0.02461,
+  "low_since": 0.02461,
+  "alert_count": 2
+ },
+ "VIRTUALUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-29T12:37:24.350097+00:00",
+  "pool_entry_price": 0.3469,
+  "high_since": 0.3469,
+  "low_since": 0.3469,
+  "alert_count": 2
+ },
+ "ORCLBUSDT": {
+  "grade": "D",
+  "total": -30,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 96.84,
+  "high_since": 96.84,
+  "low_since": 96.84,
+  "alert_count": 1
+ },
+ "TQQQG_USDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 47.48,
+  "high_since": 47.48,
+  "low_since": 47.48,
+  "alert_count": 1
+ },
+ "SPYBUSDT": {
+  "grade": "C",
+  "total": -24,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 722.16,
+  "high_since": 722.16,
+  "low_since": 722.16,
+  "alert_count": 2
+ },
+ "MPLX_USDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 0.04766,
+  "high_since": 0.04766,
+  "low_since": 0.04766,
+  "alert_count": 1
+ },
+ "XTEN_USDT": {
+  "grade": "B",
+  "total": 4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AGLDUSDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 0.1085,
+  "high_since": 0.1085,
+  "low_since": 0.1085,
+  "alert_count": 2
+ },
+ "ETHFIUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.4505,
+  "high_since": 0.465,
+  "low_since": 0.4505,
+  "alert_count": 2
+ },
+ "ATOMUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.936,
+  "high_since": 0.936,
+  "low_since": 0.936,
+  "alert_count": 2
+ },
+ "STXUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.2119,
+  "high_since": 0.2119,
+  "low_since": 0.2119,
+  "alert_count": 2
+ },
+ "CRVUSDT": {
+  "grade": "D",
+  "total": -30,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 0.1292,
+  "high_since": 0.1292,
+  "low_since": 0.1292,
+  "alert_count": 1
  },
  "DODOUSDT": {
-  "grade": "B",
-  "total": 7,
+  "grade": "C",
+  "total": -8,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
   "pool_entry_price": 0.03651,
@@ -2169,53 +2037,191 @@
   "low_since": 0.03651,
   "alert_count": 2
  },
- "MSFTG_USDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 468.49,
-  "high_since": 468.49,
-  "low_since": 468.49,
-  "alert_count": 2
- },
- "ACEUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.0629,
-  "high_since": 0.0629,
-  "low_since": 0.0629,
-  "alert_count": 2
- },
- "SKYUSDT": {
-  "grade": "C",
-  "total": -14,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-03T18:12:48.296152+00:00",
-  "pool_entry_price": 0.04656,
-  "high_since": 0.04656,
-  "low_since": 0.04656,
-  "alert_count": 2
- },
- "MANTRAUSDT": {
+ "TRUST_USDT": {
   "grade": "C",
   "total": -2,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 0.0667,
+  "high_since": 0.0667,
+  "low_since": 0.0667,
+  "alert_count": 1
+ },
+ "MUUG_USDT": {
+  "grade": "C",
+  "total": -2,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "PYTHUSDT": {
+  "grade": "B",
+  "total": 1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.04778,
+  "high_since": 0.04778,
+  "low_since": 0.04778,
+  "alert_count": 2
+ },
+ "ORDIUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 2.276,
+  "high_since": 2.276,
+  "low_since": 2.276,
+  "alert_count": 2
+ },
+ "WAXPUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "RAYUSDT": {
+  "grade": "C",
+  "total": -21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 1.2731,
+  "high_since": 1.2731,
+  "low_since": 1.2731,
+  "alert_count": 2
+ },
+ "PROMUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T07:12:49.246019+00:00",
+  "pool_entry_price": 4.451,
+  "high_since": 4.451,
+  "low_since": 4.451,
+  "alert_count": 2
+ },
+ "GNSUSDT": {
+  "grade": "B",
+  "total": 10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
+  "pool_entry_price": 0.228,
+  "high_since": 0.228,
+  "low_since": 0.228,
+  "alert_count": 2
+ },
+ "PENDLEUSDT": {
+  "grade": "C",
+  "total": -22,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 1.23,
+  "high_since": 1.23,
+  "low_since": 1.23,
+  "alert_count": 2
+ },
+ "METABUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 648.51,
+  "high_since": 648.51,
+  "low_since": 648.51,
+  "alert_count": 1
+ },
+ "GOOGLG_USDT": {
+  "grade": "D",
+  "total": -26,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 271.85,
+  "high_since": 271.85,
+  "low_since": 271.85,
+  "alert_count": 1
+ },
+ "CHZUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.0089,
+  "high_since": 0.0089,
+  "low_since": 0.0089,
+  "alert_count": 2
+ },
+ "HOODBUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "HOMEUSDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 0.00373,
+  "high_since": 0.00373,
+  "low_since": 0.00373,
+  "alert_count": 1
+ },
+ "KAS_USDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BBUSDT": {
+  "grade": "B",
+  "total": 17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "XDC_USDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MRVLBUSDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 144.89,
+  "high_since": 144.89,
+  "low_since": 144.89,
+  "alert_count": 2
  },
  "LUNCUSDT": {
   "grade": "C",
-  "total": -4,
+  "total": -8,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
   "pool_entry_price": 3.999e-05,
@@ -2223,83 +2229,311 @@
   "low_since": 3.999e-05,
   "alert_count": 2
  },
- "BEAMXUSDT": {
-  "grade": "B",
-  "total": 6,
+ "ETCUSDT": {
+  "grade": "C",
+  "total": -12,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.003495,
-  "high_since": 0.003495,
-  "low_since": 0.003495,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 4.98,
+  "high_since": 4.98,
+  "low_since": 4.35,
   "alert_count": 2
  },
- "POWER_USDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.15814,
-  "high_since": 0.15814,
-  "low_since": 0.15814,
-  "alert_count": 1
- },
- "JTOUSDT": {
+ "DRAMBUSDT": {
   "grade": "B",
-  "total": 9,
+  "total": 15,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MUBARAKUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.1572,
-  "high_since": 0.1572,
-  "low_since": 0.1572,
+  "pool_entry_price": 0.02379,
+  "high_since": 0.02379,
+  "low_since": 0.02379,
   "alert_count": 2
  },
- "GALAUSDT": {
+ "IOUSDT": {
   "grade": "C",
-  "total": -4,
+  "total": -16,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 0.001167,
-  "high_since": 0.001167,
-  "low_since": 0.001167,
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 0.0809,
+  "high_since": 0.0809,
+  "low_since": 0.0695,
   "alert_count": 2
  },
- "BBUSDT": {
+ "EIGENUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-20T13:29:12.296012+00:00",
+  "pool_entry_price": 0.1175,
+  "high_since": 0.1175,
+  "low_since": 0.1175,
+  "alert_count": 2
+ },
+ "PLUMEUSDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.0109,
+  "high_since": 0.0109,
+  "low_since": 0.0109,
+  "alert_count": 2
+ },
+ "ALTUSDT": {
+  "grade": "C",
+  "total": -15,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "SKYUSDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-03T18:12:48.296152+00:00",
+  "pool_entry_price": 0.04656,
+  "high_since": 0.04656,
+  "low_since": 0.04656,
+  "alert_count": 2
+ },
+ "PORTOUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ORCLG_USDT": {
+  "grade": "C",
+  "total": -25,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 96.59,
+  "high_since": 96.59,
+  "low_since": 96.59,
+  "alert_count": 2
+ },
+ "RIFUSDT": {
   "grade": "C",
   "total": -1,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "TSLAG_USDT": {
+ "ZKUSDT": {
   "grade": "C",
-  "total": -24,
+  "total": -13,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
+  "pool_entry_price": 0.00703,
+  "high_since": 0.00703,
+  "low_since": 0.00703,
+  "alert_count": 2
+ },
+ "SAGAUSDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 361.24,
-  "high_since": 361.24,
-  "low_since": 361.24,
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 0.01221,
+  "high_since": 0.01221,
+  "low_since": 0.01221,
+  "alert_count": 2
+ },
+ "BANANAS31USDT": {
+  "grade": "B",
+  "total": 1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 0.004886,
+  "high_since": 0.004886,
+  "low_since": 0.004886,
   "alert_count": 1
  },
- "ORCLBUSDT": {
+ "AMZNG_USDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MSTRG_USDT": {
+  "grade": "D",
+  "total": -58,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 64.89,
+  "high_since": 64.89,
+  "low_since": 64.89,
+  "alert_count": 1
+ },
+ "AUDIOUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ACTUSDT": {
   "grade": "B",
   "total": 2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-02T15:59:29.553298+00:00",
+  "pool_entry_price": 0.00664,
+  "high_since": 0.00664,
+  "low_since": 0.00664,
+  "alert_count": 2
  },
- "SUSDT": {
+ "REUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ONEUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-04T09:36:45.095419+00:00",
+  "pool_entry_price": 0.000917,
+  "high_since": 0.000917,
+  "low_since": 0.000917,
+  "alert_count": 2
+ },
+ "ZENUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 3.378,
+  "high_since": 3.378,
+  "low_since": 3.378,
+  "alert_count": 2
+ },
+ "SOPHUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "IOTAUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 0.0279,
+  "high_since": 0.0279,
+  "low_since": 0.0279,
+  "alert_count": 2
+ },
+ "TUSDT": {
+  "grade": "C",
+  "total": -2,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "COMPUSDT": {
   "grade": "C",
   "total": -9,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 9.65,
+  "high_since": 9.65,
+  "low_since": 9.65,
+  "alert_count": 2
+ },
+ "DRV_USDT": {
+  "grade": "C",
+  "total": -5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-21T02:45:48.923898+00:00",
+  "pool_entry_price": 0.27202,
+  "high_since": 0.27202,
+  "low_since": 0.27202,
+  "alert_count": 2
+ },
+ "CRWVBUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "NVDAON_USDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 132.39,
+  "high_since": 132.39,
+  "low_since": 132.39,
+  "alert_count": 2
+ },
+ "BELUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "FIDAUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "LDOUSDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.205,
+  "high_since": 0.205,
+  "low_since": 0.205,
+  "alert_count": 2
+ },
+ "SUSDT": {
+  "grade": "B",
+  "total": 3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
   "pool_entry_price": 0.02246,
@@ -2308,664 +2542,16 @@
   "alert_count": 2
  },
  "USELESS_USDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "WUSDT": {
-  "grade": "B",
-  "total": 16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.00727,
-  "high_since": 0.00727,
-  "low_since": 0.007,
-  "alert_count": 2
- },
- "SXTUSDT": {
-  "grade": "B",
-  "total": 20,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.00862,
-  "high_since": 0.00862,
-  "low_since": 0.00715,
-  "alert_count": 2
- },
- "LDOUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.205,
-  "high_since": 0.205,
-  "low_since": 0.205,
-  "alert_count": 2
- },
- "PYTHUSDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.04778,
-  "high_since": 0.04778,
-  "low_since": 0.04778,
-  "alert_count": 2
- },
- "COMPUSDT": {
-  "grade": "C",
-  "total": -3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 9.65,
-  "high_since": 9.65,
-  "low_since": 9.65,
-  "alert_count": 2
- },
- "AAPLG_USDT": {
-  "grade": "C",
-  "total": -15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "AGLDUSDT": {
-  "grade": "A",
-  "total": 39,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.1085,
-  "high_since": 0.1085,
-  "low_since": 0.1085,
-  "alert_count": 1
- },
- "BONKUSDT": {
-  "grade": "C",
-  "total": -11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 1.89e-06,
-  "high_since": 1.89e-06,
-  "low_since": 1.89e-06,
-  "alert_count": 2
- },
- "RITUAL_USDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ACTUSDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-02T15:59:29.553298+00:00",
-  "pool_entry_price": 0.00664,
-  "high_since": 0.00664,
-  "low_since": 0.00664,
-  "alert_count": 2
- },
- "LINEAUSDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.001908,
-  "high_since": 0.001908,
-  "low_since": 0.001908,
-  "alert_count": 2
- },
- "SPKUSDT": {
-  "grade": "B",
-  "total": 8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-26T15:35:08.344346+00:00",
-  "pool_entry_price": 0.011895,
-  "high_since": 0.011895,
-  "low_since": 0.011895,
-  "alert_count": 2
- },
- "AXTIBUSDT": {
-  "grade": "C",
-  "total": -9,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "TQQQG_USDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 47.48,
-  "high_since": 47.48,
-  "low_since": 47.48,
-  "alert_count": 1
- },
- "ONEUSDT": {
-  "grade": "B",
-  "total": 18,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-04T09:36:45.095419+00:00",
-  "pool_entry_price": 0.000917,
-  "high_since": 0.000917,
-  "low_since": 0.000917,
-  "alert_count": 2
- },
- "BGSC_USDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "REUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MEGAUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-25T04:32:28.798849+00:00",
-  "pool_entry_price": 0.04138,
-  "high_since": 0.04138,
-  "low_since": 0.04138,
-  "alert_count": 2
- },
- "ORCLG_USDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 96.59,
-  "high_since": 96.59,
-  "low_since": 96.59,
-  "alert_count": 2
- },
- "METAG_USDT": {
-  "grade": "C",
-  "total": -15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CATIUSDT": {
-  "grade": "C",
-  "total": -12,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CRWVBUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MINIMAXG_USDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 21.85,
-  "high_since": 21.85,
-  "low_since": 21.85,
-  "alert_count": 2
- },
- "BAN_USDT": {
-  "grade": "B",
-  "total": 12,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "GLMRUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "2ZUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.01376,
-  "high_since": 0.01376,
-  "low_since": 0.01376,
-  "alert_count": 1
- },
- "METABUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 648.51,
-  "high_since": 648.51,
-  "low_since": 648.51,
-  "alert_count": 1
- },
- "SUSHIUSDT": {
-  "grade": "A",
-  "total": 37,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.1307,
-  "high_since": 0.1307,
-  "low_since": 0.1307,
-  "alert_count": 0
- },
- "SAPIENUSDT": {
-  "grade": "B",
-  "total": 21,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "NEXOUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "GOOGLG_USDT": {
   "grade": "C",
   "total": -16,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 284.85,
-  "high_since": 284.85,
-  "low_since": 283.64,
-  "alert_count": 2
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "METUSDT": {
-  "grade": "B",
-  "total": 18,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 0.1766,
-  "high_since": 0.1766,
-  "low_since": 0.1766,
-  "alert_count": 2
- },
- "OGNUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SHAZBUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "OPENUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "WBETHUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 1587.06,
-  "high_since": 1587.06,
-  "low_since": 1587.06,
-  "alert_count": 2
- },
- "INTWBUSDT": {
-  "grade": "B",
-  "total": 8,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 4.78,
-  "high_since": 4.78,
-  "low_since": 4.78,
-  "alert_count": 1
- },
- "VANAUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
-  "pool_entry_price": 0.58,
-  "high_since": 0.58,
-  "low_since": 0.58,
-  "alert_count": 2
- },
- "NVDAON_USDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 132.39,
-  "high_since": 132.39,
-  "low_since": 132.39,
-  "alert_count": 2
- },
- "MSTRG_USDT": {
-  "grade": "C",
-  "total": -19,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 67.63,
-  "high_since": 67.63,
-  "low_since": 67.63,
-  "alert_count": 1
- },
- "XIAOMIBUSDT": {
-  "grade": "B",
-  "total": 23,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "IVVG_USDT": {
-  "grade": "B",
-  "total": 12,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CRCLX_USDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "LAPTOP_USDT": {
-  "grade": "B",
-  "total": 12,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MPLX_USDT": {
-  "grade": "A",
-  "total": 28,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.04766,
-  "high_since": 0.04766,
-  "low_since": 0.04766,
-  "alert_count": 0
- },
- "BATUSDT": {
-  "grade": "C",
-  "total": -8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ORCAUSDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 1.14,
-  "high_since": 1.14,
-  "low_since": 1.14,
-  "alert_count": 2
- },
- "PNUTUSDT": {
-  "grade": "C",
-  "total": -9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 0.0237,
-  "high_since": 0.0237,
-  "low_since": 0.0237,
-  "alert_count": 2
- },
- "GTCUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "NFLXBUSDT": {
-  "grade": "C",
-  "total": -5,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "YBUSDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "TNSRUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.0144,
-  "high_since": 0.0144,
-  "low_since": 0.0144,
-  "alert_count": 1
- },
- "ZHIPUG_USDT": {
-  "grade": "C",
-  "total": -12,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ROBOUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CENT_USDT": {
-  "grade": "B",
-  "total": 16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "NEIROUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 3.585e-05,
-  "high_since": 3.585e-05,
-  "low_since": 3.585e-05,
-  "alert_count": 2
- },
- "LAYERUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
-  "pool_entry_price": 0.0349,
-  "high_since": 0.0349,
-  "low_since": 0.0349,
-  "alert_count": 1
- },
- "DEXEUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.89,
-  "high_since": 0.89,
-  "low_since": 0.89,
-  "alert_count": 2
- },
- "DRAMBUSDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "AMZNBUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 257.05,
-  "high_since": 257.05,
-  "low_since": 257.05,
-  "alert_count": 2
- },
- "MSFTBUSDT": {
+ "AAOIBUSDT": {
   "grade": "C",
   "total": -14,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SANDUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.02616,
-  "high_since": 0.02616,
-  "low_since": 0.02616,
-  "alert_count": 2
- },
- "AAPLBUSDT": {
-  "grade": "C",
-  "total": -10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CFXUSDT": {
-  "grade": "B",
-  "total": 18,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.02477,
-  "high_since": 0.02477,
-  "low_since": 0.02477,
-  "alert_count": 2
- },
- "ROSEUSDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 0.00343,
-  "high_since": 0.00343,
-  "low_since": 0.00343,
-  "alert_count": 2
- },
- "COHRBUSDT": {
-  "grade": "B",
-  "total": 12,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "AVAUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-29T20:54:53.772714+00:00",
-  "pool_entry_price": 0.2538,
-  "high_since": 0.2538,
-  "low_since": 0.2538,
-  "alert_count": 2
- },
- "SIGNUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "HEMIUSDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "RADUSDT": {
-  "grade": "C",
-  "total": -8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T09:06:50.951650+00:00",
-  "pool_entry_price": 0.138,
-  "high_since": 0.138,
-  "low_since": 0.138,
-  "alert_count": 2
- },
- "AAOIBUSDT": {
-  "grade": "B",
-  "total": 4,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
   "pool_entry_price": 33.89,
@@ -2973,323 +2559,11 @@
   "low_since": 33.89,
   "alert_count": 2
  },
- "SKDDBUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "VETUSDT": {
-  "grade": "C",
-  "total": -3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "AXSUSDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.529,
-  "high_since": 0.529,
-  "low_since": 0.529,
-  "alert_count": 2
- },
- "XDC_USDT": {
-  "grade": "C",
-  "total": -16,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "XTZUSDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "BEG_USDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ASMLBUSDT": {
-  "grade": "C",
-  "total": -15,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SAMSUNGG_USDT": {
-  "grade": "C",
-  "total": -15,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "FORMUSDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "RUNEUSDT": {
-  "grade": "C",
-  "total": -9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.449,
-  "high_since": 0.449,
-  "low_since": 0.449,
-  "alert_count": 2
- },
- "CELOUSDT": {
-  "grade": "C",
-  "total": -3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.04918,
-  "high_since": 0.04918,
-  "low_since": 0.04918,
-  "alert_count": 2
- },
- "BTT_USDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "GUSDT": {
-  "grade": "C",
-  "total": -9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "GIGGLEUSDT": {
-  "grade": "C",
-  "total": -16,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-14T19:53:21.128936+00:00",
-  "pool_entry_price": 22.76,
-  "high_since": 22.76,
-  "low_since": 22.76,
-  "alert_count": 2
- },
- "LSKUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.1036,
-  "high_since": 0.1036,
-  "low_since": 0.1036,
-  "alert_count": 2
- },
- "CYPHBUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ERAUSDT": {
-  "grade": "C",
-  "total": -12,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.0445,
-  "high_since": 0.0445,
-  "low_since": 0.0445,
-  "alert_count": 2
- },
- "AMZNG_USDT": {
-  "grade": "C",
-  "total": -7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "DUSKUSDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ANTON_USDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "QNTBUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
-  "pool_entry_price": 52.71,
-  "high_since": 52.71,
-  "low_since": 52.71,
-  "alert_count": 1
- },
- "GNSUSDT": {
-  "grade": "B",
-  "total": 9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T04:17:32.129401+00:00",
-  "pool_entry_price": 0.228,
-  "high_since": 0.228,
-  "low_since": 0.228,
-  "alert_count": 2
- },
- "Q_USDT": {
-  "grade": "C",
-  "total": -5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "AIN_USDT": {
-  "grade": "C",
-  "total": -18,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "TRBUSDT": {
-  "grade": "C",
-  "total": -11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 10.8,
-  "high_since": 10.8,
-  "low_since": 10.8,
-  "alert_count": 2
- },
- "CFGUSDT": {
-  "grade": "D",
-  "total": -26,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.0457,
-  "high_since": 0.0457,
-  "low_since": 0.0457,
-  "alert_count": 1
- },
- "TWTUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.2075,
-  "high_since": 0.2075,
-  "low_since": 0.2075,
-  "alert_count": 2
- },
- "IOSTUSDT": {
-  "grade": "C",
-  "total": -3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SUPERUSDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
-  "pool_entry_price": 0.0978,
-  "high_since": 0.0978,
-  "low_since": 0.0978,
-  "alert_count": 2
- },
- "SKHYNIXG_USDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "QCOMBUSDT": {
-  "grade": "C",
-  "total": -8,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CRWVG_USDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 44.66,
-  "high_since": 44.97,
-  "low_since": 44.49,
-  "alert_count": 2
- },
- "FRHCBUSDT": {
-  "grade": "B",
-  "total": 8,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 173.21,
-  "high_since": 173.21,
-  "low_since": 173.21,
-  "alert_count": 1
- },
- "PHAUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 0.025,
-  "high_since": 0.025,
-  "low_since": 0.025,
-  "alert_count": 2
- },
- "ZEST_USDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "FARTCOIN_USDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.07244,
-  "high_since": 0.07244,
-  "low_since": 0.07244,
-  "alert_count": 2
- },
  "ARIA_USDT": {
   "grade": "C",
-  "total": -21,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-11-23T13:58:43.760368+00:00",
   "pool_entry_price": 0.35722,
@@ -3297,125 +2571,533 @@
   "low_since": 0.35722,
   "alert_count": 2
  },
- "RSRUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MINIMAXBUSDT": {
+ "H_USDT": {
   "grade": "B",
-  "total": 15,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "XECUSDT": {
-  "grade": "B",
-  "total": 11,
+  "total": 9,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "RLCUSDT": {
-  "grade": "B",
-  "total": 12,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "BEBUSDT": {
-  "grade": "C",
-  "total": -10,
-  "risk": 40,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
-  "pool_entry_price": 183.96,
-  "high_since": 185.81,
-  "low_since": 183.96,
-  "alert_count": 2
- },
- "AMDON_USDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "THETAUSDT": {
-  "grade": "B",
-  "total": 21,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "INTCG_USDT": {
-  "grade": "C",
-  "total": -13,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ZKCUSDT": {
-  "grade": "A",
-  "total": 27,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.018,
-  "high_since": 0.018,
-  "low_since": 0.018,
-  "alert_count": 0
- },
- "ALTUSDT": {
-  "grade": "B",
-  "total": 10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CVXUSDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "KAIAUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
-  "pool_entry_price": 0.0252,
-  "high_since": 0.0252,
-  "low_since": 0.0252,
+  "pool_entry_price": 0.004212,
+  "high_since": 0.004212,
+  "low_since": 0.004212,
   "alert_count": 2
  },
- "LUMIAUSDT": {
+ "KSTRBUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "NFLXBUSDT": {
+  "grade": "B",
+  "total": 4,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "METUSDT": {
+  "grade": "C",
+  "total": -5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 0.1766,
+  "high_since": 0.1766,
+  "low_since": 0.1766,
+  "alert_count": 2
+ },
+ "MEGAUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-25T04:32:28.798849+00:00",
+  "pool_entry_price": 0.04138,
+  "high_since": 0.04138,
+  "low_since": 0.04138,
+  "alert_count": 2
+ },
+ "ROBOUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "VANAUSDT": {
+  "grade": "B",
+  "total": 1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
+  "pool_entry_price": 0.58,
+  "high_since": 0.58,
+  "low_since": 0.58,
+  "alert_count": 2
+ },
+ "REZUSDT": {
   "grade": "C",
   "total": -14,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.0388,
-  "high_since": 0.0388,
-  "low_since": 0.0388,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 0.002636,
+  "high_since": 0.002636,
+  "low_since": 0.002636,
   "alert_count": 2
  },
- "ZILUSDT": {
-  "grade": "A",
-  "total": 25,
+ "MANTRAUSDT": {
+  "grade": "C",
+  "total": -19,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BTTCUSDT": {
+  "grade": "B",
+  "total": 15,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 3e-07,
+  "high_since": 3.4e-07,
+  "low_since": 3e-07,
+  "alert_count": 3
+ },
+ "TREEUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "GALAUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 0.001167,
+  "high_since": 0.001167,
+  "low_since": 0.001167,
+  "alert_count": 2
+ },
+ "IVVG_USDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MITOUSDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "DIAUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "COHRBUSDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "INTCG_USDT": {
+  "grade": "C",
+  "total": -21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BRKBBUSDT": {
+  "grade": "B",
+  "total": 20,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BONKUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 1.89e-06,
+  "high_since": 1.89e-06,
+  "low_since": 1.89e-06,
+  "alert_count": 2
+ },
+ "BSV_USDT": {
+  "grade": "C",
+  "total": -6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
+  "pool_entry_price": 14.51,
+  "high_since": 14.51,
+  "low_since": 14.51,
+  "alert_count": 2
+ },
+ "KAITOUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.1127,
+  "high_since": 0.1127,
+  "low_since": 0.1127,
+  "alert_count": 2
+ },
+ "INTWBUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 4.78,
+  "high_since": 4.78,
+  "low_since": 4.78,
+  "alert_count": 1
+ },
+ "AUCTIONUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "PNUTUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T04:00:16.323215+00:00",
+  "pool_entry_price": 0.0237,
+  "high_since": 0.0237,
+  "low_since": 0.0237,
+  "alert_count": 2
+ },
+ "AMZNBUSDT": {
+  "grade": "D",
+  "total": -26,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 250.32,
+  "high_since": 250.32,
+  "low_since": 250.32,
+  "alert_count": 1
+ },
+ "ZHIPUG_USDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ZILUSDT": {
+  "grade": "C",
+  "total": -6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "long",
   "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
   "pool_entry_price": 0.000774,
   "high_since": 0.000774,
   "low_since": 0.000774,
+  "alert_count": 1
+ },
+ "ORCAUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 1.14,
+  "high_since": 1.14,
+  "low_since": 1.14,
+  "alert_count": 2
+ },
+ "WUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 0.00727,
+  "high_since": 0.00727,
+  "low_since": 0.007,
+  "alert_count": 2
+ },
+ "JOEUSDT": {
+  "grade": "B",
+  "total": 18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T13:31:51.587721+00:00",
+  "pool_entry_price": 0.0165,
+  "high_since": 0.0165,
+  "low_since": 0.0165,
+  "alert_count": 1
+ },
+ "BGSC_USDT": {
+  "grade": "C",
+  "total": -4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BOMEUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.000377,
+  "high_since": 0.000377,
+  "low_since": 0.000377,
+  "alert_count": 2
+ },
+ "SKDDBUSDT": {
+  "grade": "B",
+  "total": 7,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "LINEAUSDT": {
+  "grade": "B",
+  "total": 7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 0.001908,
+  "high_since": 0.001908,
+  "low_since": 0.001908,
+  "alert_count": 2
+ },
+ "VETUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AXTIBUSDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "HEMIUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "NEIROUSDT": {
+  "grade": "C",
+  "total": -20,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 3.585e-05,
+  "high_since": 3.585e-05,
+  "low_since": 3.585e-05,
+  "alert_count": 2
+ },
+ "ARKMUSDT": {
+  "grade": "C",
+  "total": -5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "SHAZBUSDT": {
+  "grade": "B",
+  "total": 8,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "OPGUSDT": {
+  "grade": "B",
+  "total": 10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.1135,
+  "high_since": 0.1135,
+  "low_since": 0.1135,
+  "alert_count": 2
+ },
+ "BEAMXUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.003495,
+  "high_since": 0.003495,
+  "low_since": 0.003495,
+  "alert_count": 2
+ },
+ "QNTBUSDT": {
+  "grade": "D",
+  "total": -52,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 52.24,
+  "high_since": 52.24,
+  "low_since": 52.24,
+  "alert_count": 1
+ },
+ "ACEUSDT": {
+  "grade": "B",
+  "total": 6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.0629,
+  "high_since": 0.0629,
+  "low_since": 0.0629,
+  "alert_count": 2
+ },
+ "MINIMAXBUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ERAUSDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.0445,
+  "high_since": 0.0445,
+  "low_since": 0.0445,
+  "alert_count": 2
+ },
+ "CSCOG_USDT": {
+  "grade": "C",
+  "total": -21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "GRASS_USDT": {
+  "grade": "A",
+  "total": 44,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 0.3024,
+  "high_since": 0.3024,
+  "low_since": 0.3024,
   "alert_count": 0
  },
- "IRENBUSDT": {
+ "MBLUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 0.000494,
+  "high_since": 0.000494,
+  "low_since": 0.000494,
+  "alert_count": 1
+ },
+ "WBETHUSDT": {
   "grade": "B",
-  "total": 9,
+  "total": 3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
+  "pool_entry_price": 1587.06,
+  "high_since": 1587.06,
+  "low_since": 1587.06,
+  "alert_count": 2
+ },
+ "LSKUSDT": {
+  "grade": "B",
+  "total": 7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.1036,
+  "high_since": 0.1036,
+  "low_since": 0.1036,
+  "alert_count": 2
+ },
+ "EDUUSDT": {
+  "grade": "B",
+  "total": 23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AVAUSDT": {
+  "grade": "B",
+  "total": 5,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-29T20:54:53.772714+00:00",
+  "pool_entry_price": 0.2538,
+  "high_since": 0.2538,
+  "low_since": 0.2538,
+  "alert_count": 2
+ },
+ "LAPTOP_USDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "SPKUSDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-11-26T15:35:08.344346+00:00",
+  "pool_entry_price": 0.011895,
+  "high_since": 0.011895,
+  "low_since": 0.011895,
+  "alert_count": 2
+ },
+ "FORMUSDT": {
+  "grade": "C",
+  "total": -6,
   "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "IRENBUSDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
   "pool_entry_price": 12.84,
@@ -3423,161 +3105,437 @@
   "low_since": 12.84,
   "alert_count": 2
  },
- "DJTBUSDT": {
-  "grade": "C",
-  "total": -15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MVLLBUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "FHE_USDT": {
-  "grade": "C",
-  "total": -19,
-  "risk": 45,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "BIGTIMEUSDT": {
-  "grade": "C",
-  "total": -18,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-04T09:36:45.095419+00:00",
-  "pool_entry_price": 0.00572,
-  "high_since": 0.00572,
-  "low_since": 0.00572,
-  "alert_count": 2
- },
- "STONK_USDT": {
-  "grade": "B",
-  "total": 8,
-  "risk": 25,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ATMUSDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "LUNAUSDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "KAVAUSDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
-  "pool_entry_price": 0.02239,
-  "high_since": 0.02239,
-  "low_since": 0.02239,
-  "alert_count": 2
- },
- "FLOKIUSDT": {
+ "ENJUSDT": {
   "grade": "C",
   "total": -3,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-01T02:38:04.279898+00:00",
-  "pool_entry_price": 1.654e-05,
-  "high_since": 1.654e-05,
-  "low_since": 1.654e-05,
-  "alert_count": 2
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "WALUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "DEEP_USDT": {
+ "ROSEUSDT": {
   "grade": "C",
-  "total": -7,
+  "total": -8,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "NVDAX_USDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "HOODON_USDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "PARTIUSDT": {
-  "grade": "C",
-  "total": -20,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "PI_USDT": {
-  "grade": "B",
-  "total": 5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "BERAUSDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.0602,
-  "high_since": 0.0602,
-  "low_since": 0.0602,
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 0.00343,
+  "high_since": 0.00343,
+  "low_since": 0.00343,
   "alert_count": 2
  },
- "O_USDT": {
+ "NEXOUSDT": {
   "grade": "C",
-  "total": -22,
+  "total": -13,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "AGPUBUSDT": {
+ "ZKCUSDT": {
   "grade": "C",
-  "total": -12,
+  "total": -14,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
+  "pool_entry_price": 0.018,
+  "high_since": 0.018,
+  "low_since": 0.018,
+  "alert_count": 1
  },
- "CSCOG_USDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MRNABUSDT": {
-  "grade": "C",
-  "total": -18,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "QIUSDT": {
-  "grade": "C",
-  "total": -5,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "LAB_USDT": {
+ "LQTYUSDT": {
   "grade": "B",
   "total": 8,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ICNT_USDT": {
+  "grade": "B",
+  "total": 2,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "0GUSDT": {
+  "grade": "B",
+  "total": 4,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "CVXUSDT": {
+  "grade": "B",
+  "total": 12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "QCOMBUSDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BABYUSDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "DEXEUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 0.89,
+  "high_since": 0.89,
+  "low_since": 0.89,
+  "alert_count": 2
+ },
+ "NVDAX_USDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ANTON_USDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "CFXUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.02477,
+  "high_since": 0.02477,
+  "low_since": 0.02477,
+  "alert_count": 2
+ },
+ "YBUSDT": {
+  "grade": "C",
+  "total": -21,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "PLTRG_USDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AGPUBUSDT": {
+  "grade": "B",
+  "total": 8,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "KAIAUSDT": {
+  "grade": "C",
+  "total": -24,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
+  "pool_entry_price": 0.0252,
+  "high_since": 0.0252,
+  "low_since": 0.0252,
+  "alert_count": 2
+ },
+ "SIGNUSDT": {
+  "grade": "B",
+  "total": 8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "O_USDT": {
+  "grade": "C",
+  "total": -20,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "THEUSDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AAPLBUSDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "JELLYJELLY_USDT": {
+  "grade": "A",
+  "total": 26,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 0.05259,
+  "high_since": 0.05259,
+  "low_since": 0.05259,
+  "alert_count": 0
+ },
+ "STOUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AMPUSDT": {
+  "grade": "C",
+  "total": -6,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AVGOON_USDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "XECUSDT": {
+  "grade": "C",
+  "total": -24,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "LUMIAUSDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.0388,
+  "high_since": 0.0388,
+  "low_since": 0.0388,
+  "alert_count": 2
+ },
+ "SANDUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.02616,
+  "high_since": 0.02616,
+  "low_since": 0.02616,
+  "alert_count": 2
+ },
+ "TRBUSDT": {
+  "grade": "C",
+  "total": -14,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 10.8,
+  "high_since": 10.8,
+  "low_since": 10.8,
+  "alert_count": 2
+ },
+ "BATUSDT": {
+  "grade": "B",
+  "total": 1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "CRWVG_USDT": {
+  "grade": "C",
+  "total": -10,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 44.66,
+  "high_since": 44.97,
+  "low_since": 44.49,
+  "alert_count": 2
+ },
+ "MSFTBUSDT": {
+  "grade": "C",
+  "total": -24,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "GLMRUSDT": {
+  "grade": "C",
+  "total": -17,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "MVLLBUSDT": {
+  "grade": "C",
+  "total": -19,
+  "risk": 25,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "TNSRUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.0144,
+  "high_since": 0.0144,
+  "low_since": 0.0144,
+  "alert_count": 1
+ },
+ "PLTRBUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "YGGUSDT": {
+  "grade": "B",
+  "total": 0,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "AMDON_USDT": {
+  "grade": "C",
+  "total": -25,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "CRCLX_USDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "CELOUSDT": {
+  "grade": "C",
+  "total": -15,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.04918,
+  "high_since": 0.04918,
+  "low_since": 0.04918,
+  "alert_count": 2
+ },
+ "SUPERUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.0978,
+  "high_since": 0.0978,
+  "low_since": 0.0978,
+  "alert_count": 2
+ },
+ "LPTUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "REQUSDT": {
+  "grade": "C",
+  "total": -22,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "XCN_USDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "RKLBBUSDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "GIGGLEUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-14T19:53:21.128936+00:00",
+  "pool_entry_price": 22.76,
+  "high_since": 22.76,
+  "low_since": 22.76,
+  "alert_count": 2
+ },
+ "THETAUSDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "OPENUSDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "GUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "SPCXON_USDT": {
+  "grade": "B",
+  "total": 12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "LLYG_USDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "DYDXUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BEAT_USDT": {
+  "grade": "C",
+  "total": -7,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-11-25T04:32:28.798849+00:00",
+  "pool_entry_price": 0.06258,
+  "high_since": 0.06258,
+  "low_since": 0.06258,
+  "alert_count": 2
+ },
+ "STONK_USDT": {
+  "grade": "C",
+  "total": -13,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "XTZUSDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "LAB_USDT": {
+  "grade": "B",
+  "total": 1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
   "pool_entry_ts": "2026-12-04T18:21:36.960799+00:00",
   "pool_entry_price": 0.02561,
@@ -3585,286 +3543,220 @@
   "low_since": 0.02561,
   "alert_count": 2
  },
- "API3USDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ATUSDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "CYBERUSDT": {
-  "grade": "B",
-  "total": 17,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MIRAUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "OPNUSDT": {
-  "grade": "B",
-  "total": 15,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
-  "pool_entry_price": 0.0225,
-  "high_since": 0.0225,
-  "low_since": 0.0225,
-  "alert_count": 2
- },
- "STABLE_USDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "DELLG_USDT": {
-  "grade": "B",
-  "total": 24,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "IMXUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "MAGICUSDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
  "TSLAON_USDT": {
   "grade": "C",
-  "total": -18,
+  "total": -22,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "DYDXUSDT": {
+ "WINUSDT": {
   "grade": "B",
-  "total": 11,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "total": 4,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 4.394e-05,
+  "high_since": 4.394e-05,
+  "low_since": 4.394e-05,
+  "alert_count": 1
  },
  "HAEDALUSDT": {
   "grade": "B",
   "total": 0,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "BANKUSDT": {
-  "grade": "B",
-  "total": 9,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SOPHUSDT": {
+ "BEBUSDT": {
   "grade": "C",
-  "total": -13,
+  "total": -19,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SOON_USDT": {
-  "grade": "B",
-  "total": 6,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "GPSUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ONGUSDT": {
-  "grade": "A",
-  "total": 26,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 0.05103,
-  "high_since": 0.05103,
-  "low_since": 0.05103,
-  "alert_count": 1
- },
- "ENSUSDT": {
-  "grade": "B",
-  "total": 1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SSVUSDT": {
-  "grade": "C",
-  "total": -4,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
+  "ts": "2026-12-10T20:06:32.725171+00:00",
   "pool_direction": "short",
-  "pool_entry_ts": "2026-12-09T01:27:48.679687+00:00",
-  "pool_entry_price": 1.834,
-  "high_since": 1.834,
-  "low_since": 1.834,
-  "alert_count": 1
- },
- "MSTRON_USDT": {
-  "grade": "C",
-  "total": -6,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "METISUSDT": {
-  "grade": "A",
-  "total": 25,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 1.79,
-  "high_since": 1.79,
-  "low_since": 1.79,
-  "alert_count": 1
- },
- "THEUSDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "XCN_USDT": {
-  "grade": "C",
-  "total": -2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ENSOUSDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "long",
-  "pool_entry_ts": "2026-11-30T12:15:30.766604+00:00",
-  "pool_entry_price": 0.363,
-  "high_since": 0.363,
-  "low_since": 0.363,
+  "pool_entry_ts": "2026-12-08T15:42:41.416578+00:00",
+  "pool_entry_price": 183.96,
+  "high_since": 185.81,
+  "low_since": 183.96,
   "alert_count": 2
  },
- "MSTRX_USDT": {
-  "grade": "B",
-  "total": 0,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "HMSTRUSDT": {
-  "grade": "B",
-  "total": 2,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "UP_USDT": {
-  "grade": "C",
-  "total": -10,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "HUMAUSDT": {
-  "grade": "B",
-  "total": 13,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "SPYON_USDT": {
-  "grade": "D",
-  "total": -30,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_entry_price": 719.84,
-  "high_since": 719.84,
-  "low_since": 719.84,
-  "alert_count": 0
- },
- "AVGOON_USDT": {
-  "grade": "B",
-  "total": 11,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "FOGOUSDT": {
-  "grade": "C",
-  "total": -1,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "LPTUSDT": {
-  "grade": "B",
-  "total": 7,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "TUTUSDT": {
-  "grade": "B",
-  "total": 17,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "ICNT_USDT": {
+ "AVNTUSDT": {
   "grade": "B",
   "total": 1,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "MEUSDT": {
-  "grade": "B",
-  "total": 3,
-  "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
- },
- "KOMA_USDT": {
+ "BEG_USDT": {
   "grade": "C",
-  "total": -6,
+  "total": -11,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "NOTUSDT": {
-  "grade": "C",
-  "total": -10,
+ "MRVLG_USDT": {
+  "grade": "D",
+  "total": -37,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 147.99,
+  "high_since": 147.99,
+  "low_since": 147.99,
+  "alert_count": 0
  },
- "YGGUSDT": {
+ "DEEP_USDT": {
   "grade": "C",
-  "total": -2,
+  "total": -17,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "RKLBBUSDT": {
+ "CYBERUSDT": {
   "grade": "C",
-  "total": -4,
-  "risk": 20,
-  "ts": "2026-12-10T04:31:22.239044+00:00"
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  },
- "BEAT_USDT": {
+ "KGSTUSDT": {
+  "grade": "A",
+  "total": 31,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 0.011264,
+  "high_since": 0.011264,
+  "low_since": 0.011264,
+  "alert_count": 0
+ },
+ "JPMG_USDT": {
+  "grade": "C",
+  "total": -23,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ATMUSDT": {
+  "grade": "C",
+  "total": -9,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "RUNEUSDT": {
+  "grade": "C",
+  "total": -8,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.449,
+  "high_since": 0.449,
+  "low_since": 0.449,
+  "alert_count": 2
+ },
+ "AXSUSDT": {
   "grade": "C",
   "total": -15,
   "risk": 0,
-  "ts": "2026-12-10T04:31:22.239044+00:00",
-  "pool_direction": "short",
-  "pool_entry_ts": "2026-11-25T04:32:28.798849+00:00",
-  "pool_entry_price": 0.06258,
-  "high_since": 0.06258,
-  "low_since": 0.06258,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "long",
+  "pool_entry_ts": "2026-12-06T16:26:32.871256+00:00",
+  "pool_entry_price": 0.529,
+  "high_since": 0.529,
+  "low_since": 0.529,
   "alert_count": 2
+ },
+ "HUMAUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ASMLBUSDT": {
+  "grade": "D",
+  "total": -36,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_entry_price": 1258.81,
+  "high_since": 1258.81,
+  "low_since": 1258.81,
+  "alert_count": 1
+ },
+ "BR_USDT": {
+  "grade": "C",
+  "total": -1,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "PARTIUSDT": {
+  "grade": "C",
+  "total": -20,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ELIZAOS_USDT": {
+  "grade": "B",
+  "total": 15,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ADXUSDT": {
+  "grade": "C",
+  "total": -3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "FOGOUSDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "ON_USDT": {
+  "grade": "C",
+  "total": -12,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BERAUSDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 20,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-05T01:09:42.864262+00:00",
+  "pool_entry_price": 0.0602,
+  "high_since": 0.0602,
+  "low_since": 0.0602,
+  "alert_count": 2
+ },
+ "ARMBUSDT": {
+  "grade": "C",
+  "total": -16,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "BACG_USDT": {
+  "grade": "C",
+  "total": -18,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
+ },
+ "PHAUSDT": {
+  "grade": "B",
+  "total": 3,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00",
+  "pool_direction": "short",
+  "pool_entry_ts": "2026-12-07T15:02:58.959944+00:00",
+  "pool_entry_price": 0.025,
+  "high_since": 0.025,
+  "low_since": 0.025,
+  "alert_count": 2
+ },
+ "PI_USDT": {
+  "grade": "C",
+  "total": -11,
+  "risk": 0,
+  "ts": "2026-12-10T20:06:32.725171+00:00"
  }
 }
